@@ -1,0 +1,17 @@
+# flask
+# torch
+# torchvision
+# transformers
+# Pillow
+# opencv-python-headless
+# albumentations
+
+
+#pip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu117
+#pip install tensorflow keras
+
+tensorflow
+numpy
+opencv-python
+matplotlib
+pillow
